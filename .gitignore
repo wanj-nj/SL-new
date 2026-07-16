@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+public/rp_carla_rigged_001_yup_a.glb
